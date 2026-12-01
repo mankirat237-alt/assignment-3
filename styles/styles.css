@@ -1,0 +1,224 @@
+/************* your name: Mankirat Sandhu *************/
+
+/************* site defaults *************/
+body {
+  width: 950px;
+  margin: 0 auto;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+}
+
+/* Flex containers */
+.flex {
+  display: flex;
+}
+
+/************* site-wide text styling *************/
+
+h1 {
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.large-text {
+  font-size: 24px;
+}
+
+.fake-button {
+  background-color: #e5af42;
+  text-align: center;
+  line-height: 3;
+  border: 1px solid black;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+main a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+
+.fake-button:hover,
+.blue-hover:hover {
+  text-decoration: underline;
+  background-color: #4278e5;
+  color: white;
+  cursor: pointer;
+}
+
+/************* header/footer styling *************/
+
+header,
+footer {
+  background-color: #e5af42;
+}
+
+header {
+  height: 150px;
+}
+
+header img {
+  width: 100px;
+  height: 100px;
+  margin: 25px;
+}
+
+header a {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
+
+footer {
+  height: 60px;
+  font-weight: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/************* index page *************/
+
+.index > .flex:first-child {
+  display: flex;
+  gap: 25px;
+}
+
+.about-us {
+  flex: 1;
+}
+
+.index > .flex:first-child img {
+  width: 300px;
+  height: auto;
+  margin-bottom: 50px;
+}
+
+.index h2 {
+  line-height: 36px;
+}
+
+.index p {
+  margin-bottom: 12px;
+}
+
+.index > .flex:last-child {
+  justify-content: center;
+  gap: 150px;
+}
+
+.index .fake-button {
+  width: 250px;
+}
+
+/************* bookings page *************/
+
+.booking-page {
+  width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+.day-selector {
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.day-selector li {
+  width: 60px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.small-button {
+  border: 1px solid black;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.top-margin {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+#clear-button {
+  width: 200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.clicked {
+  background-color: #e5af42;
+}
+
+.booking-page * {
+  text-align: center;
+}
+
+/************* contact page *************/
+
+.contact {
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact form {
+  width: 474px;
+}
+
+.contact form > div {
+  display: flex;
+  gap: 24px;
+}
+
+.contact label {
+  width: 150px;
+  text-align: right;
+}
+
+.contact input,
+.contact textarea {
+  width: 300px;
+  box-sizing: border-box;
+}
+
+.contact textarea {
+  height: 150px;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  font-family: "Montserrat", sans-serif;
+  line-height: 24px;
+  font-size: 16px;
+  border: 1px solid black;
+  margin-bottom: 24px;
+}
+
+.contact button {
+  width: 300px;
+  margin-left: 174px;
+  cursor: pointer;
+}
